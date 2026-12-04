@@ -72,6 +72,12 @@ Java • Spring Boot • React.js • MySQL • JPA • JWT • Scheduling • E
 
 ## 🚀 Featured Projects
 
+### ✉️ Campus Lost and Found -- http://3.25.235.85:8080
+Full Stack email notification platform built to streamline campus lost-and-found reporting, delivering dynamic HTML confirmation emails to users and instant alerts to administrators.
+
+**Java • Spring Boot • Spring Mail (SMTP) • HTML • Thymeleaf  • CSS • JavaScript**
+**Server & Deployment: AWS EC2 (Amazon Linux 2023), Maven, nohup**
+
 ### 🚆 Train Problem Calculator -- https://vedumhatre.github.io/TrainProblemComputation/
 Web calculator that solves railway aptitude problems such as train length, platform length, relative speed, crossing time, meeting speed ratio and train speed.
 
