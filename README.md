@@ -76,6 +76,7 @@ Java • Spring Boot • React.js • MySQL • JPA • JWT • Scheduling • E
 Full Stack email notification platform built to streamline campus lost-and-found reporting, delivering dynamic HTML confirmation emails to users and instant alerts to administrators.
 
 **Java • Spring Boot • Spring Mail (SMTP) • HTML • Thymeleaf  • CSS • JavaScript**
+
 **Server & Deployment: AWS EC2 (Amazon Linux 2023), Maven, nohup**
 
 ### 🚆 Train Problem Calculator -- https://vedumhatre.github.io/TrainProblemComputation/
